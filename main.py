@@ -12,9 +12,7 @@ app = FastAPIxccc(
 
 
 # ---------- Models ----------
-class Item(
-    
-    BaseModel):
+class Item(BaseModel):
     name: str
     description: Optional[str] = None
     price: float
